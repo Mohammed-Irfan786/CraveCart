@@ -12,11 +12,24 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "http://localhost:5000/api";
+const API = "http://cravecart-ks3f.onrender/api";
+const FRONTEND_URL = window.location.origin;
+
+const DEFAULT_IMAGE = `${FRONTEND_URL}/images/food-placeholder.jpg`;
+
+const getImageUrl = (image) => {
+  if (!image) return DEFAULT_IMAGE;
+
+  if (image.startsWith("http://") || image.startsWith("https://")) {
+    return image;
+  }
+
+  return `${FRONTEND_URL}/${image.replace(/^\/+/, "")}`;
+};
 
 const money = (n) => `₹${Number(n).toFixed(0)}`;
 
-const DEFAULT_IMAGE = "/images/food-placeholder.jpg";
+
 
 const blank = {
   name: "",
