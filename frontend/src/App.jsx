@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = "http://cravecart-ks3f.onrender/api";
+const API = "https://cravecart-i31z.onrender.com/api";
 const FRONTEND_URL = window.location.origin;
 
 const DEFAULT_IMAGE = `${FRONTEND_URL}/images/food-placeholder.jpg`;
